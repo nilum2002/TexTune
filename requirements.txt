@@ -1,0 +1,18 @@
+# ThermoTune / TexTune production-delay prediction
+# Install with:  pip install -r requirements.txt
+
+# --- Core data stack ---
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+
+# --- Modelling ---
+scikit-learn>=1.5
+joblib>=1.4
+
+# --- Visualisation ---
+matplotlib>=3.8
+
+# --- Notebook environment ---
+jupyterlab>=4.0
+ipykernel>=6.29
